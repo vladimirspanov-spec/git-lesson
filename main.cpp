@@ -1,6 +1,6 @@
 #include <iostream>
 int main() {
-    int a;
+    int a, b;
     std::cin >> a;
     return 0;
 }
